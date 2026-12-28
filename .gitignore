@@ -1,0 +1,29 @@
+# Gradle / Android Studio
+local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+*.iml
+.idea/
+captures/
+.cxx/
+
+# Signing & secrets
+*.keystore
+*.jks
+secret.properties
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local work / test artifacts
+.workbuddy/
+.tmp_shizuku/
+screenshots_v2/
+*.miora
+.DS_Store
+Thumbs.db
