@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cleartext denied by default. Only the fixed relay alias may use HTTP;
+     OkHttp DNS is pinned and PrivateIpPolicy enforces RFC1918 CIDR on the configured host. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">pc-relay.harness.local</domain>
+    </domain-config>
+</network-security-config>

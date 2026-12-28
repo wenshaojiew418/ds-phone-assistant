@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Debug-only E2E configuration bridge; non-exported, absent from all release builds. -->
+    <application>
+        <receiver
+            android:name=".debug.DebugBridgeReceiver"
+            android:exported="true" />
+    </application>
+</manifest>

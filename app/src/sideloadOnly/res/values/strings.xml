@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_desc">用于经用户审批后读取屏幕节点并执行点击/输入（仅 sideload 版本）。可能触发目标 App 风控，请自行承担风险。</string>
+</resources>
